@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<style>
+    @page {
+        size: A4;
+        margin: 20mm;
+        background-color: #Fdfdfd;
+        @bottom-right {
+            content: counter(page) " / " counter(pages);
+            font-family: 'Segoe UI', sans-serif;
+            font-size: 10pt;
+            color: #7f8c8d;
+        }
+    }
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: #2c3e50;
+        line-height: 1.6;
+        margin: 0;
+        padding: 0;
+        direction: ltr; /* Latin script is LTR */
+    }
+    .header-container {
+        text-align: center;
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+        border-bottom: 3px solid #2980b9;
+    }
+    h1 {
+        color: #2980b9;
+        font-size: 26pt;
+        margin-bottom: 5px;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+    }
+    .subtitle {
+        font-size: 14pt;
+        color: #7f8c8d;
+        font-style: italic;
+    }
+    .level-badge {
+        display: inline-block;
+        background-color: #e67e22;
+        color: white;
+        padding: 5px 15px;
+        border-radius: 20px;
+        font-weight: bold;
+        margin-top: 10px;
+        font-size: 12pt;
+    }
+    h2 {
+        color: #27ae60;
+        font-size: 18pt;
+        margin-top: 30px;
+        border-left: 5px solid #27ae60;
+        padding-left: 10px;
+        background-color: #eaeded;
+        padding: 8px 10px;
+        border-radius: 0 4px 4px 0;
+    }
+    h3 {
+        color: #8e44ad;
+        font-size: 14pt;
+        margin-top: 20px;
+        border-bottom: 1px solid #d7bde2;
+        padding-bottom: 5px;
+    }
+    .box {
+        background-color: #ffffff;
+        border: 1px solid #bdc3c7;
+        border-radius: 8px;
+        padding: 15px 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+    .box-dialogue {
+        border-top: 4px solid #3498db;
+        background-color: #ebf5fb;
+    }
+    .box-grammar {
+        border-top: 4px solid #9b59b6;
+        background-color: #f5eef8;
+    }
+    .box-vocab {
+        border-top: 4px solid #1abc9c;
+        background-color: #e8f8f5;
+    }
+    .box-exercise {
+        border-top: 4px solid #f39c12;
+        background-color: #fef5e7;
+    }
+    .highlight {
+        font-weight: bold;
+        color: #c0392b;
+        background-color: #fadbd8;
+        padding: 2px 5px;
+        border-radius: 3px;
+    }
+    .speaker {
+        font-weight: bold;
+        color: #2980b9;
+        display: inline-block;
+        width: 80px;
+    }
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 15px 0;
+        background-color: #fff;
+    }
+    th, td {
+        border: 1px solid #d5dbdb;
+        padding: 10px 15px;
+        text-align: left;
+    }
+    th {
+        background-color: #ecf0f1;
+        font-weight: bold;
+        color: #34495e;
+        text-transform: uppercase;
+        font-size: 11pt;
+    }
+    td {
+        font-size: 11pt;
+    }
+    ul, ol {
+        margin: 10px 0;
+        padding-left: 25px;
+    }
+    li {
+        margin-bottom: 5px;
+    }
+    .vocab-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 15px;
+    }
+    .page-break {
+        page-break-before: always;
+    }
+    .centered {
+        text-align: center;
+    }
+</style>
+</head>
+<body>
+
+    <div class="header-container">
+        <h1>Moroccan Darija</h1>
+        <div class="subtitle">Beginner's Foundation Course (Latin Script)</div>
+        <div class="level-badge">Level: A1 - A2</div>
+    </div>
+
+    <div class="box box-vocab" style="border-top-color: #34495e; background-color: #f4f6f7;">
+        <h3>🎯 Learning Objectives (Ahdaf)</h3>
+        <ul>
+            <li>Introduce yourself and greet others in Moroccan Darija.</li>
+            <li>Use personal pronouns (Ana, Nta, Nti) and demonstratives (Hada, Hadi).</li>
+            <li>Conjugate common verbs in the present tense (L'modari3).</li>
+            <li>Ask and answer essential questions (Who, What, Where, When, Why).</li>
+            <li>Talk about daily routines, family, and occupations.</li>
+        </ul>
+    </div>
+
+    <h2>🗣️ 1. Greetings & Introductions (Dialogue)</h2>
+    <div class="box box-dialogue">
+        <p><span class="speaker">A:</span> Salam 3alikom <span style="color:#7f8c8d;">(Hello / Peace be upon you)</span></p>
+        <p><span class="speaker">B:</span> Wa 3alikom salam <span style="color:#7f8c8d;">(And upon you peace)</span></p>
+        <p><span class="speaker">A:</span> Kif dayer /a? <span style="color:#7f8c8d;">(How are you? M/F)</span></p>
+        <p><span class="speaker">B:</span> Labas l'7amdolillah o nta /i? <span style="color:#7f8c8d;">(Fine praise be to God, and you?)</span></p>
+        <p><span class="speaker">A:</span> Bikhir l'7amdolillah. <span style="color:#7f8c8d;">(Good, praise be to God)</span></p>
+        <p><span class="speaker">B:</span> Chuno smitek? <span style="color:#7f8c8d;">(What is your name?)</span></p>
+        <p><span class="speaker">A:</span> Smiti Juan. O nta /i? <span style="color:#7f8c8d;">(My name is Juan. And you?)</span></p>
+        <p><span class="speaker">B:</span> Smiti Carmen. <span style="color:#7f8c8d;">(My name is Carmen)</span></p>
+        <p><span class="speaker">A:</span> Met'charfin. <span style="color:#7f8c8d;">(Nice to meet you)</span></p>
+    </div>
+
+    <h2>🧠 2. Grammar: Pronouns & Identifying People</h2>
+    
+    <div class="box box-grammar">
+        <h3>A. Personal Pronouns (Dama-ir)</h3>
+        <table>
+            <tr>
+                <th>English</th>
+                <th>Darija</th>
+                <th>Possessive (My, Your...)</th>
+            </tr>
+            <tr>
+                <td>I</td>
+                <td><span class="highlight">Ana</span></td>
+                <td>Smit <span class="highlight">i</span> (My name)</td>
+            </tr>
+            <tr>
+                <td>You (M / F)</td>
+                <td><span class="highlight">Nta</span> / <span class="highlight">Nti</span></td>
+                <td>Smit <span class="highlight">ek</span> (Your name)</td>
+            </tr>
+            <tr>
+                <td>He / She</td>
+                <td><span class="highlight">Huwa</span> / <span class="highlight">Hiya</span></td>
+                <td>Smit <span class="highlight">u</span> (His) / Smit <span class="highlight">ha</span> (Her)</td>
+            </tr>
+            <tr>
+                <td>We</td>
+                <td><span class="highlight">7na</span></td>
+                <td>Smit <span class="highlight">na</span> (Our name)</td>
+            </tr>
+            <tr>
+                <td>You (Plural)</td>
+                <td><span class="highlight">Ntuma</span></td>
+                <td>Smit <span class="highlight">kum</span> (Your name)</td>
+            </tr>
+            <tr>
+                <td>They</td>
+                <td><span class="highlight">Huma</span></td>
+                <td>Smit <span class="highlight">hum</span> (Their name)</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="box box-grammar">
+        <h3>B. Demonstratives (Hada / Hadi)</h3>
+        <p><strong>Shkun hada?</strong> (Who is this? - M) &rarr; <span class="highlight">Hada</span> Ronaldo. / Hada l'ostad.</p>
+        <p><strong>Shkun hadi?</strong> (Who is this? - F) &rarr; <span class="highlight">Hadi</span> Carmen. / Hadi l'ostada.</p>
+    </div>
+
+    <div class="box box-exercise">
+        <h3>📝 Exercise 1: Fill in the Blanks</h3>
+        <ul>
+            <li>Chkun Juan? &rarr; Hada ........................................</li>
+            <li>Chkun nta /i? &rarr; Ana ........................................</li>
+            <li>L'katiba d l'medrasa &rarr; ...................... Fadwa</li>
+            <li>L'ostad dyali &rarr; ...................... Jamal</li>
+        </ul>
+    </div>
+
+    <div class="page-break"></div>
+
+    <h2>📖 3. Vocabulary: Professions & Family</h2>
+
+    <div class="box box-vocab">
+        <h3>Occupations (L'khedma)</h3>
+        <table>
+            <tr>
+                <th>Masculine (M)</th>
+                <th>Feminine (F)</th>
+                <th>English</th>
+            </tr>
+            <tr>
+                <td>Tbib</td>
+                <td>Tbiba</td>
+                <td>Doctor</td>
+            </tr>
+            <tr>
+                <td>Mohandes</td>
+                <td>Mohandessa</td>
+                <td>Engineer</td>
+            </tr>
+            <tr>
+                <td>Ostad</td>
+                <td>Ostada</td>
+                <td>Teacher</td>
+            </tr>
+            <tr>
+                <td>Modir</td>
+                <td>Modira</td>
+                <td>Director / Manager</td>
+            </tr>
+            <tr>
+                <td>Talib</td>
+                <td>Taliba</td>
+                <td>Student</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="box box-vocab">
+        <h3>Family (L'3a-ila)</h3>
+        <div style="display:flex; justify-content: space-between;">
+            <ul style="flex:1;">
+                <li><strong>Ab / Baba:</strong> Father</li>
+                <li><strong>Om / Mama:</strong> Mother</li>
+                <li><strong>Akh / Khuya:</strong> Brother</li>
+                <li><strong>Okht / Khti:</strong> Sister</li>
+                <li><strong>Ibn / Weldi:</strong> Son</li>
+            </ul>
+            <ul style="flex:1;">
+                <li><strong>Bent:</strong> Daughter / Girl</li>
+                <li><strong>3amm(i) / 3amma(ti):</strong> Paternal Uncle/Aunt</li>
+                <li><strong>Khal(i) / Khala(ti):</strong> Maternal Uncle/Aunt</li>
+                <li><strong>Jed / Jeda:</strong> Grandfather / Grandmother</li>
+                <li><strong>Rajel / Mra:</strong> Man (Husband) / Woman (Wife)</li>
+            </ul>
+        </div>
+    </div>
+
+    <h2>⚙️ 4. Verbs in Present Tense (L'modari3)</h2>
+    
+    <div class="box box-grammar">
+        <h3>Verbs: 9ra (Read/Study) & Sken (Live)</h3>
+        <table>
+            <tr>
+                <th>Pronoun</th>
+                <th>9ra (To study)</th>
+                <th>Sken (To live)</th>
+                <th>Khdem (To work)</th>
+            </tr>
+            <tr>
+                <td>Ana</td>
+                <td><span class="highlight">Kan</span>'9ra</td>
+                <td><span class="highlight">Kan</span>'skun</td>
+                <td><span class="highlight">Kan</span>'khdem</td>
+            </tr>
+            <tr>
+                <td>Nta / Nti</td>
+                <td><span class="highlight">Kat</span>'9ra / <span class="highlight">Kat</span>'9rai</td>
+                <td><span class="highlight">Kat</span>'skun / <span class="highlight">Kat</span>'sekni</td>
+                <td><span class="highlight">Kat</span>'khdem / <span class="highlight">Kat</span>'khedmi</td>
+            </tr>
+            <tr>
+                <td>Huwa</td>
+                <td><span class="highlight">Kay</span>'9ra</td>
+                <td><span class="highlight">Kay</span>'skun</td>
+                <td><span class="highlight">Kay</span>'khdem</td>
+            </tr>
+            <tr>
+                <td>Hiya</td>
+                <td><span class="highlight">Kat</span>'9ra</td>
+                <td><span class="highlight">Kat</span>'skun</td>
+                <td><span class="highlight">Kat</span>'khdem</td>
+            </tr>
+            <tr>
+                <td>7na (We)</td>
+                <td><span class="highlight">Kan</span>'9rau</td>
+                <td><span class="highlight">Kan</span>'sknu</td>
+                <td><span class="highlight">Kan</span>'khdmu</td>
+            </tr>
+            <tr>
+                <td>Ntuma</td>
+                <td><span class="highlight">Kat</span>'9rau</td>
+                <td><span class="highlight">Kat</span>'sknu</td>
+                <td><span class="highlight">Kat</span>'khdmu</td>
+            </tr>
+            <tr>
+                <td>Huma</td>
+                <td><span class="highlight">Kay</span>'9rau</td>
+                <td><span class="highlight">Kay</span>'sknu</td>
+                <td><span class="highlight">Kay</span>'khdmu</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="page-break"></div>
+
+    <h2>❓ 5. Asking Questions (Question Words)</h2>
+
+    <div class="box box-vocab">
+        <ul>
+            <li><strong>Shenno / Ash...?</strong> (What?) &rarr; <span style="color:#555;">Shenno khedam? Ash kat'9ra?</span></li>
+            <li><strong>Shkun...?</strong> (Who?) &rarr; <span style="color:#555;">Shkun hada?</span></li>
+            <li><strong>Fayen / Fin...?</strong> (Where?) &rarr; <span style="color:#555;">Fin katsken? Fayen katakul?</span></li>
+            <li><strong>Mnin / Mayen...?</strong> (From where?) &rarr; <span style="color:#555;">Mnin nta? Mnin chriti had l'ktab?</span></li>
+            <li><strong>Fu9ach / Imta / Fuyakh...?</strong> (When?) &rarr; <span style="color:#555;">Fu9ach katkhruj men dar?</span></li>
+            <li><strong>3lach...?</strong> (Why?) &rarr; <span style="color:#555;">3lach mchiti n cinema? (Reply with: 7it / Bach)</span></li>
+            <li><strong>Ch7al...?</strong> (How much/many?) &rarr; <span style="color:#555;">B-ch7al sserwal? Ch7al sa3a?</span></li>
+            <li><strong>Kifach...?</strong> (How?) &rarr; <span style="color:#555;">Kifach kan9ulu "please" b darija?</span></li>
+            <li><strong>Wach...?</strong> (Are/Do...?) &rarr; <span style="color:#555;">Wach nta maghribi? (Reply with: Yeh / Lla)</span></li>
+        </ul>
+    </div>
+
+    <div class="box box-exercise">
+        <h3>📝 Exercise 2: Question Practice</h3>
+        <p>Ask a question starting with "Shenno":</p>
+        <ul>
+            <li>Ka t'mchi l souq t'chri tefa7. &rarr; ..................................................... ka t'dir f sou9?</li>
+            <li>Ka n'9ra l'3arabia. &rarr; ..................................................... ka t'9ra?</li>
+            <li>Sa3id ka y'9ra l'jarida. &rarr; ..................................................... ka y'9ra Said?</li>
+        </ul>
+    </div>
+
+    <h2>🕰️ 6. Daily Routine (L'wa9t w L'barnamaj)</h2>
+
+    <div class="box box-vocab">
+        <p><strong>Times of the Day:</strong></p>
+        <ul>
+            <li><strong>F sba7 (Morning):</strong> Kan'fi9, kan'ftar (L'ftour), kan'khdem, kan'9ra.</li>
+            <li><strong>F noss nhar (Noon):</strong> Kan'tghadda (L'ghda), kan'rta7.</li>
+            <li><strong>F l'3shiya (Afternoon):</strong> Kan'mshi n l'9ahwa, kan'dir riada.</li>
+            <li><strong>F lil (Night):</strong> Kan't3asha (L'3cha), kan'tferrej f televesion, kan'n3ass.</li>
+        </ul>
+    </div>
+
+    <div class="box box-dialogue">
+        <h3>Reading Text: Salma's Routine</h3>
+        <p style="font-style: italic;">
+            "Meli kansma3 l adan dyal l fjer kanfi9 m n3ass, kanod w kanmchi n l toilet, kantweda w kansalli, mara mara kanrja3 nen3as chi sa3a, men ba3d kanmchi n l kouzina w kan3adel l 9ahwa w kanftar. Mora l ftor kanjma3 lbit dyali, w f nafs l wa9t kansma3 l akhbar f radio. Kanlbess 7wayji w f 7:30 kankhroj m dar, 7it kandkhol n l khedma f 8:00."
+        </p>
+    </div>
+
+    <div class="box box-exercise">
+        <h3>📝 Exercise 3: True or False (S7i7 wla Ghalat)</h3>
+        <ul>
+            <li>Salma katftar f chi 9ahwa. ( .................... )</li>
+            <li>Katkhroj m dar f 7:30. ( .................... )</li>
+            <li>F l'3chia kayegless m3a s7abu f l 9ahwa. ( .................... )</li>
+        </ul>
+    </div>
+
+    <div class="box box-exercise" style="border-top-color: #c0392b; background-color: #fdedec;">
+        <h3>🔄 Transform the Sentence</h3>
+        <p><strong>Ana kanjma3 l bit dyali b yedi ta wa7ed ma kayjm3u li.</strong></p>
+        <ul>
+            <li>Nta: ................................................................................................</li>
+            <li>Hiya: ................................................................................................</li>
+            <li>7na: ................................................................................................</li>
+            <li>Huma: ..............................................................................................</li>
+        </ul>
+    </div>
+
+</body>
+</html>
